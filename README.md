@@ -1,6 +1,7 @@
 # InSight - Instagram Profiling AI
 
 ![Python Version](https://img.shields.io/badge/python-3.10+-blue.svg)
+[![PyPI version](https://badge.fury.io/py/insight-osint-cli.svg)](https://badge.fury.io/py/insight-osint-cli)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Type](https://img.shields.io/badge/type-OSINT-red.svg)
 ![Status](https://img.shields.io/badge/status-Active-success.svg)
@@ -24,14 +25,17 @@ InSight is an advanced AI-powered Open Source Intelligence (OSINT) tool designed
 
 ## [ INSTALLATION ]
 
-1. **Clone the repository:**
+### Method 1: Install via PyPI (Recommended)
+You can easily install the tool globally using pip:
 ```bash
-git clone https://github.com/yourusername/InSight.git
-cd InSight
+pip install insight-osint-cli
 ```
 
-2. **Install requirements and configure the global CLI:**
+### Method 2: Install from Source
+If you prefer to clone the repository and install it manually:
 ```bash
+git clone https://github.com/makesikann/insight.git
+cd insight
 pip install -r requirements.txt
 pip install -e .
 ```
